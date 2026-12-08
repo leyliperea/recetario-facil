@@ -4,8 +4,9 @@ PWA de recetas sencillas con buscador, categorías, favoritos y lista de compras
 
 ## Funciones
 
-- Seis accesos con iconos: búsqueda, favoritos, compras, receta al azar, apariencia y modo oscuro.
-- Temas lila, verde y durazno, texto grande y preferencias guardadas en el navegador.
+- Accesos rápidos para búsqueda, favoritos, compras, receta al azar, apariencia, modo oscuro y una receta rápida tipo mini widget.
+- Temas lila, verde y durazno, texto grande, vista compacta y pantalla completa. Las preferencias se guardan en el navegador.
+- Compartir recetas como imagen con el menú del sistema (incluido Windows), abrir WhatsApp con un resumen y enlace, o copiar la receta.
 - Seis recetas con ingredientes e instrucciones.
 - Instalación como PWA y caché sin conexión después de la primera visita. Las imágenes externas requieren haber sido cargadas antes.
 - Definición experimental de widget de Windows; necesita instalación y pruebas en un entorno compatible.
@@ -22,10 +23,19 @@ En Settings → Pages selecciona Deploy from a branch, rama `main` y carpeta `/ 
 
 Los favoritos, compras y preferencias se guardan solo en el navegador actual. No hay servidor, cuentas ni sincronización entre dispositivos.
 
+## Microsoft Store
+
+La app ya está publicada por HTTPS y tiene manifest, service worker, iconos y widget de Windows. Para enviarla a Microsoft Store:
+
+1. En Partner Center, reserva el nombre **Recetario Fácil** y copia el `Package ID`, `Publisher ID` y nombre de publisher.
+2. En [PWABuilder](https://www.pwabuilder.com/), analiza `https://leyliperea.github.io/recetario-facil/` y genera el paquete de Windows con esos datos.
+3. En Partner Center, completa la ficha (descripción, capturas, clasificación por edad) y sube los paquetes `.msixbundle` y `.classic.appxbundle` para certificación.
+
+La cuenta de Partner Center y la aprobación de Microsoft son necesarias para que aparezca en la tienda. No guardes credenciales ni documentos de identidad en este repositorio.
+
 ## Pendiente
 
-- Compartir recetas como imagen.
-- Verificar la instalación del widget en Windows.
+- Verificar el widget de Windows en un equipo compatible.
 
 
 ## Notificaciones y push

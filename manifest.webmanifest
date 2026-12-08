@@ -2,7 +2,7 @@
   "name": "Recetario Fácil",
   "short_name": "Recetario",
   "lang": "es",
-  "description": "Recetas sencillas, favoritos y lista de compras.",
+  "description": "Recetas sencillas con favoritos, lista de compras y opciones para compartir.",
   "start_url": "/recetario-facil/",
   "scope": "/recetario-facil/",
   "display": "standalone",
